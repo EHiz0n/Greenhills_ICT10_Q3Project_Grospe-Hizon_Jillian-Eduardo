@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Sign up</title>
+</head>
+<body>
+    <form>
+        <input type="text" id="input1" placeholder="Enter your username"><br>
+        <input type="password" id="input2" placeholder="Enter your password"><br>
+        <input type="button" py-click="account_register" value="Enter">
+    </form>
+    <div id="result" style="color:cornflowerblue; font-size: 20px"></div>
+    <py-script src="sing_up.py"></py-script>
+
+    <div class="topnav">
+        <a class="active" href="sign_up.html">Sign Up</a>
+        <a href="team_check.html">Team Checker</a>
+        <a href="players.html">Players</a>
+</div>
+</body>
+</html>
